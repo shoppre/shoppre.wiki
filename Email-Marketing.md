@@ -12,4 +12,8 @@ You will get credentials like below
 
 ### Setup own server
 
-Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com and goto the url https://goo.gl/LZ8SNL fillup details)
+Step 1: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
+
+Step 2: Register to https://goo.gl/LZ8SNL 
+
+Step 3: Make $10 Payment for Server using this [link](https://myaccount.shoppre.com/direct/payment)
