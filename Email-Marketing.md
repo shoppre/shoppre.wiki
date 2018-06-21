@@ -16,4 +16,4 @@ Step 1: Domain Details: Please point the subdomain(In which url the panel is wan
 
 Step 2: Register to https://goo.gl/LZ8SNL 
 
-Step 3: Make $10 Payment for Server using this [link](https://myaccount.shoppre.com/direct/payment)
+Step 3: Make $10 Payment for Nano Server which sends 5 emails/second for Server using this [link](https://myaccount.shoppre.com/direct/payment)
