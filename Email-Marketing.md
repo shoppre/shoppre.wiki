@@ -16,8 +16,6 @@ You will get credentials like below
 
 **Step 2**: Register to https://goo.gl/LZ8SNL 
 
-**Step 3**: Make $10 Payment for Nano Server which sends 5 emails/second for Server using this [link](https://myaccount.shoppre.com/direct/payment)
-
 ### Pricing
 
 | Class  | Price  | Emails Per Second  |
@@ -27,4 +25,8 @@ You will get credentials like below
 |  Mini | $40  | 20 |
 
 For more volume contact engineering@shoppre.com
+
+**Step 3**: Make Payment for Server based on your requirement using this [link](https://myaccount.shoppre.com/direct/payment)
+
+
 
