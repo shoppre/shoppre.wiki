@@ -7,5 +7,5 @@ Step 3: Go to [Security Credentials](https://console.aws.amazon.com/iam/home?reg
 
 You will get credentials like below
 
-Access Key ID: AKIAJASD6V5ZV76U3QKQ
+Access Key ID: AKIAJASD6V5ZV76U3QKQ<br>
 Secret Key: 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
