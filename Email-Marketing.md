@@ -9,3 +9,7 @@ You will get credentials like below
 
 **Access Key ID**: AKIAJASD6V5ZV76U3QKQ<br>
 **Secret Key**: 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
+
+### Setup own server
+
+Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com and goto the url https://goo.gl/LZ8SNL fillup details)
