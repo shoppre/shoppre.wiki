@@ -1,11 +1,11 @@
 
-Step 1: Signup to [AWS](https://portal.aws.amazon.com/billing/signup?utm_source=shoppre&nc2=h_ct&redirect_url=https%3A%2F%2Faws.amazon.com%2Fregistration-confirmation#/start)
+**Step 1**: Signup to [AWS](https://portal.aws.amazon.com/billing/signup?utm_source=shoppre&nc2=h_ct&redirect_url=https%3A%2F%2Faws.amazon.com%2Fregistration-confirmation#/start)
 
-Step 2: Verify the email id which you like to send suing [Amazon Simple Email Service](https://us-west-2.console.aws.amazon.com/ses/home?region=us-west-2#verified-senders-email:)
+**Step 2**: Verify the email id which you like to send suing [Amazon Simple Email Service](https://us-west-2.console.aws.amazon.com/ses/home?region=us-west-2#verified-senders-email:)
 
-Step 3: Go to [Security Credentials](https://console.aws.amazon.com/iam/home?region=us-west-2#security_credential) and then click on *Access keys (access key ID and secret access key)* then Click on blue button *Create New Access Key* select Region *us-west-2*
+**Step 3**: Go to [Security Credentials](https://console.aws.amazon.com/iam/home?region=us-west-2#security_credential) and then click on *Access keys (access key ID and secret access key)* then Click on blue button *Create New Access Key* select Region *us-west-2*
 
 You will get credentials like below
 
-Access Key ID: AKIAJASD6V5ZV76U3QKQ<br>
-Secret Key: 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
+**Access Key ID**: AKIAJASD6V5ZV76U3QKQ<br>
+**Secret Key**: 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
