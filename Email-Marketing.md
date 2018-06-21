@@ -15,11 +15,11 @@ You will get credentials like below
 
 #### Pricing
 
-| Class  | Price  | Emails Per Second  |
+| Class  | Price  | Emails |
 |---|---|---|
-|  Nano | $10 | 5 |
-|  Micro | $20 | 10  |
-|  Mini | $40  | 20 |
+|  Nano | $10 | 5 per second |
+|  Micro | $20 | 10 per second |
+|  Mini | $40  | 20 per second |
 
 For more volume contact engineering@shoppre.com
 
