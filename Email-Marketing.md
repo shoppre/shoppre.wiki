@@ -12,8 +12,19 @@ You will get credentials like below
 
 ### Setup own server
 
-Step 1: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
+**Step 1**: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
 
-Step 2: Register to https://goo.gl/LZ8SNL 
+**Step 2**: Register to https://goo.gl/LZ8SNL 
 
-Step 3: Make $10 Payment for Nano Server which sends 5 emails/second for Server using this [link](https://myaccount.shoppre.com/direct/payment)
+**Step 3**: Make $10 Payment for Nano Server which sends 5 emails/second for Server using this [link](https://myaccount.shoppre.com/direct/payment)
+
+### Pricing
+
+| Class  | Price  | Emails Per Second  |
+|---|---|---|
+|  Nano | $10 | 5 |
+|  Micro | $20 | 10  |
+|  Mini | $40  | 20 |
+
+For more volume contact engineering@shoppre.com
+
