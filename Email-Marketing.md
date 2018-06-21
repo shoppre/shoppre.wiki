@@ -10,13 +10,10 @@ You will get credentials like below
 **Access Key ID**: AKIAJASD6V5ZV76U3QKQ<br>
 **Secret Key**: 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
 
-### Setup own server
+## Setup own server
 
-**Step 1**: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
 
-**Step 2**: Register to https://goo.gl/LZ8SNL 
-
-### Pricing
+#### Pricing
 
 | Class  | Price  | Emails Per Second  |
 |---|---|---|
@@ -26,7 +23,12 @@ You will get credentials like below
 
 For more volume contact engineering@shoppre.com
 
-**Step 3**: Make Payment for Server based on your requirement using this [link](https://myaccount.shoppre.com/direct/payment)
+**Step 1**: Select server size based on your need & Make first month payment using this [link](https://myaccount.shoppre.com/direct/payment)
 
+Note: while payment mention email id and phone number like **EmailServer/youremail@gmail.com/9800980098**
+
+**Step 2**: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
+
+**Step 3**: After payment, Register to https://goo.gl/forms/KdrDvPNyLiAqpDD92
 
 
