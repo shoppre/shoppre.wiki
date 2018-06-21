@@ -21,7 +21,7 @@ You will get credentials like below
 |  Micro | $20 | 10 per second |
 |  Mini | $40  | 20 per second |
 
-For more volume contact engineering@shoppre.com
+For more volume contact engineering@shoppre.com<br>
 Join slack chat for help: [![Slack](https://slack.minio.io/slack?type=svg)](https://shoppre.slack.com/messages)
 
 **Step 1**: Select server size based on your need & Make first month payment using this [link](https://myaccount.shoppre.com/direct/payment)
