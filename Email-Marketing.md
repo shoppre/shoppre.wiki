@@ -32,4 +32,7 @@ Note: while payment mention email id and phone number like **EmailServer/yourema
 
 **Step 3**: After payment, Register to https://goo.gl/forms/KdrDvPNyLiAqpDD92
 
+### for New AWS Accounts:
+
+**Step 1**: Request [AWS SES Email Sending Limit Increase](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/submit-extended-access-request.html)
 
