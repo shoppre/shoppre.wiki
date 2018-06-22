@@ -1,4 +1,6 @@
 
+Video: https://www.youtube.com/watch?v=g9NbuTcos18
+
 **Step 1**: Login to AWS
 
 **Step 2**: Select Region Suited for you
