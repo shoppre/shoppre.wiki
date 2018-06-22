@@ -30,7 +30,7 @@ Note: while payment mention email id and phone number like **EmailServer/yourema
 
 **Step 2**: Domain Details: Please point the subdomain(In which url the panel is want to be integrated For Eg: email.abc.com) to grid.shoppre.com)
 
-**Step 3**: After payment, Register to https://goo.gl/forms/KdrDvPNyLiAqpDD92
+**Step 3**: After payment, [Register](https://goo.gl/forms/KdrDvPNyLiAqpDD92)
 
 ### for New AWS Accounts:
 
