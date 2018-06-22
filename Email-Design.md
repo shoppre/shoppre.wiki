@@ -1,3 +1,2 @@
-Checcklist
+Email send fear is alive and real in every marketer’s heart that has ever had to push the “send” button on an email campaign. Even though we proof and edit for typos, and try to avoid common errors, sometimes we make a mistake, or two or three.
 
-![Preflight Checklist](https://www.campaignmonitor.com/assets/uploads/2017/02/Screen-Shot-2017-02-21-at-10.39.31-AM.png)
