@@ -1,3 +1,5 @@
+**for **Advertising Agencies, Marketing Companies, Organizations, Aggregators
+
 
 **Step 1**: Signup to [AWS](https://portal.aws.amazon.com/billing/signup?utm_source=shoppre&nc2=h_ct&redirect_url=https%3A%2F%2Faws.amazon.com%2Fregistration-confirmation#/start)
 
