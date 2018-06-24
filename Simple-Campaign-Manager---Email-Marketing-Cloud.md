@@ -1,4 +1,4 @@
-**for **Advertising Agencies, Marketing Companies, Organizations, Aggregators
+**for** Advertising Agencies, Marketing Companies, Organizations, Aggregators
 
 
 **Step 1**: Signup to [AWS](https://portal.aws.amazon.com/billing/signup?utm_source=shoppre&nc2=h_ct&redirect_url=https%3A%2F%2Faws.amazon.com%2Fregistration-confirmation#/start)
@@ -38,3 +38,5 @@ Note: while payment mention email id and phone number like **EmailServer/yourema
 
 **Step 1**: Request [AWS SES Email Sending Limit Increase](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/submit-extended-access-request.html)
 
+
+We're Hiring: https://www.indeedjobs.com/shopprecom/_hl/en_IN
