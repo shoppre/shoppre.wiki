@@ -8,3 +8,5 @@ Real world use cases:
 
 - https://github.com/smooch/conversation-extension-examples
 - https://space10-community.github.io/conversational-form/docs/0.9.80/getting-started/
+
+- https://github.com/layerhq/layer-websdk
