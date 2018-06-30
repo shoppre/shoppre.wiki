@@ -1,5 +1,6 @@
 
 Real world use cases:
+- http://agentbot-en-private.aivohelp.com/article/how-can-i-prepare-my-content-for-upload/193148
 - http://agentbot-en-private.aivohelp.com/article/implementation-process/158309
 - https://fios.verizon.com/fios-business.html
 
